@@ -1,0 +1,8 @@
+[package]
+name = "na_config"
+description = "The remake's live settings: the file the bridge reads while the game runs and the settings window writes"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]

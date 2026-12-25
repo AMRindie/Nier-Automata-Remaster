@@ -1,0 +1,49 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/na_archive",
+    "crates/na_bridge",
+    "crates/na_bridge_host",
+    "crates/na_example_plugin",
+    "crates/na_config",
+    "crates/na_formats",
+    "crates/na_installer",
+    "crates/na_menu",
+    "crates/na_mods",
+    "crates/na_render",
+    "crates/na_script",
+    "crates/na_settings",
+    "crates/na_tools",
+    "crates/na_viewer",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace.dependencies]
+na_archive = { path = "crates/na_archive" }
+na_config = { path = "crates/na_config" }
+na_formats = { path = "crates/na_formats" }
+na_menu = { path = "crates/na_menu" }
+na_mods = { path = "crates/na_mods" }
+na_render = { path = "crates/na_render" }
+na_script = { path = "crates/na_script" }
+
+wgpu = "29"
+winit = "0.30"
+glam = { version = "0.29", features = ["bytemuck"] }
+# The settings window's toolkit.
+egui = "0.34"
+egui-wgpu = "0.34"
+egui-winit = "0.34"
+bytemuck = { version = "1", features = ["derive"] }
+pollster = "0.4"
+anyhow = "1"
+log = "0.4"
+env_logger = "0.11"
+image = { version = "0.25", default-features = false, features = ["png"] }
+xxhash-rust = { version = "0.8", features = ["xxh3"] }
+# Must be the version wgpu-hal uses, so D3D12 types are the same types.
+windows = "0.62"

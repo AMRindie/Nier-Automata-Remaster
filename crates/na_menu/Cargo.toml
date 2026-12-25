@@ -1,0 +1,10 @@
+[package]
+name = "na_menu"
+description = "The remake's settings menu, in the game's own menu style: drawn in the game by the bridge, and in a window by na_settings"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+na_config.workspace = true
+egui.workspace = true

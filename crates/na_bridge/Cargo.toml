@@ -1,0 +1,52 @@
+[package]
+name = "na_bridge"
+description = "The in-game render bridge: a dinput8.dll proxy that runs wgpu inside NieR:Automata"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+na_archive.workspace = true
+na_config.workspace = true
+na_formats.workspace = true
+na_menu.workspace = true
+na_mods.workspace = true
+na_script.workspace = true
+raw-window-handle = "0.6"
+na_render.workspace = true
+wgpu.workspace = true
+egui.workspace = true
+egui-wgpu.workspace = true
+glam.workspace = true
+log.workspace = true
+bytemuck.workspace = true
+pollster.workspace = true
+anyhow.workspace = true
+image.workspace = true
+# Inline function hooks (pure Rust: disassembles and relocates with iced-x86).
+retour = "0.3"
+windows = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Direct3D_Fxc",
+    "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_Direct3D12",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_Graphics_Gdi",
+    "Win32_System_Console",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_Kernel",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Memory",
+    "Win32_System_SystemInformation",
+    "Win32_System_SystemServices",
+    "Win32_System_Threading",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+] }

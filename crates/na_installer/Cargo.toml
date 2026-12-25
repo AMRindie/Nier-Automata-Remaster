@@ -1,0 +1,39 @@
+[package]
+name = "na_installer"
+description = "The remaster's installer: one exe that finds the game, asks what to install, and puts the bridge and its pack in place"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "na_installer"
+path = "src/main.rs"
+
+# Builds the installer people download: na_installer.exe with the files it
+# installs packed onto its end.
+[[bin]]
+name = "na_pack_installer"
+path = "src/bin/na_pack_installer.rs"
+
+[dependencies]
+na_config.workspace = true
+na_formats.workspace = true
+na_menu.workspace = true
+wgpu.workspace = true
+winit.workspace = true
+egui.workspace = true
+egui-wgpu.workspace = true
+egui-winit.workspace = true
+pollster.workspace = true
+anyhow.workspace = true
+flate2 = "1"
+windows = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_System_Com",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_Registry",
+    "Win32_UI_Shell",
+    "Win32_UI_Shell_Common",
+    "Win32_UI_WindowsAndMessaging",
+] }

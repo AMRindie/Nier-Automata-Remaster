@@ -1,0 +1,25 @@
+[package]
+name = "na_bridge_host"
+description = "A stand-in for the game: a minimal D3D11 app that loads na_bridge and checks its output"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+na_archive.workspace = true
+na_formats.workspace = true
+na_mods.workspace = true
+anyhow.workspace = true
+image.workspace = true
+windows = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Direct3D_Fxc",
+    "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_Graphics_Gdi",
+    "Win32_System_LibraryLoader",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+] }

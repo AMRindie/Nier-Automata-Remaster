@@ -1,0 +1,20 @@
+[package]
+name = "na_viewer"
+description = "Standalone viewer for NieR:Automata models, rendered with na_render"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+na_archive.workspace = true
+na_formats.workspace = true
+na_render.workspace = true
+na_config.workspace = true
+wgpu.workspace = true
+winit.workspace = true
+glam.workspace = true
+pollster.workspace = true
+anyhow.workspace = true
+log.workspace = true
+env_logger.workspace = true
+image.workspace = true

@@ -1,0 +1,19 @@
+[package]
+name = "na_tools"
+description = "Command-line tools for inspecting and extracting NieR:Automata data"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "na"
+path = "src/main.rs"
+
+[dependencies]
+na_archive.workspace = true
+na_formats.workspace = true
+glam.workspace = true
+# JPEG, EXR and TGA besides PNG: texture sets as they come (Poly Haven, ambientCG).
+image = { workspace = true, features = ["jpeg", "exr", "tga"] }
+# Intel's ISPC texture compressor (BC7/BC3/BC1), prebuilt kernels included.
+intel_tex_2 = "0.5"

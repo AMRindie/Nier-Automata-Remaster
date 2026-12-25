@@ -1,0 +1,8 @@
+[package]
+name = "na_archive"
+description = "Read-only access to NieR:Automata's CPK, CRILAYLA and DAT containers"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]

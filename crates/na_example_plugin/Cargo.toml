@@ -1,0 +1,10 @@
+[package]
+name = "na_example_plugin"
+description = "A native plugin the stand-in game (na_bridge_host) tests the mods' native code with"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lib]
+name = "example_plugin"
+crate-type = ["cdylib"]

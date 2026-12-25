@@ -1,0 +1,18 @@
+/target
+/extracted
+/shots
+/cache
+# Derived from the game's archives by `na texture-hashes`.
+/pack/texture_hashes.txt
+/pack/shader_hashes.txt
+
+# Area exports from the game (na area-export): large, and the game's art.
+/exports
+# Build output inside crates.
+/crates/*/target/
+
+# Art: replacement textures and plants are never part of this repository.
+/pack/textures*/
+/pack/flora*/
+/pack/trees/
+*.dds

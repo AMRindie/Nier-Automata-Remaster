@@ -1,0 +1,25 @@
+[package]
+name = "na_render"
+description = "wgpu renderer for NieR:Automata assets"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+na_formats.workspace = true
+wgpu.workspace = true
+glam.workspace = true
+bytemuck.workspace = true
+anyhow.workspace = true
+log.workspace = true
+pollster.workspace = true
+
+# DLSS and FSR are reached through wgpu's own D3D12 device: see src/upscale.rs.
+[target.'cfg(windows)'.dependencies]
+windows = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Direct3D12",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_System_LibraryLoader",
+] }

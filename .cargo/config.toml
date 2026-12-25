@@ -1,0 +1,4 @@
+# Where the game's data/ folder is: Steam's usual place. If yours is elsewhere,
+# set NA_DATA in your environment (it wins over this).
+[env]
+NA_DATA = "C:/Program Files (x86)/Steam/steamapps/common/NieRAutomata/data"

@@ -1,0 +1,11 @@
+[package]
+name = "na_formats"
+description = "Parsers for NieR:Automata's asset formats (WMB3 models, WTA/WTP textures)"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+na_archive.workspace = true
+log.workspace = true
+xxhash-rust.workspace = true

@@ -1,0 +1,9 @@
+{
+  "format": 2,
+  "name": "Photo Mode",
+  "version": "1.0",
+  "author": "NieR:Automata Remaster",
+  "description": "Freezes the world and frees the camera for pictures. F3 opens it.",
+  "script": "main.lua",
+  "on_by_default": true
+}
